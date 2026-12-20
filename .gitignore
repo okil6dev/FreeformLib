@@ -1,0 +1,26 @@
+### Gradle ###
+.gradle/
+build/
+
+### IDEs ###
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+### Minecraft ###
+run/
+run-data/
+.mixin.out/
+src/generated/**/.cache/
+repo/
+
+### OS ###
+.DS_Store
+Thumbs.db

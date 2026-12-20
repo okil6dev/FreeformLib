@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.okil.freeformlib.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "BlockElementDeserializerMixin",
+    "BlockElementRotationMixin",
+    "FaceBakeryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

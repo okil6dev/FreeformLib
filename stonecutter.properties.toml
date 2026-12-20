@@ -1,0 +1,79 @@
+# Centralized properties shared by all version nodes.
+mod.id = "freeformlib"
+mod.name = "FreeformLib"
+mod.description = "A simple mod wich adds ulimited rotation angles and multi rotation angles into the game let ur modeling skils go high!"
+mod.version = "1.0"
+mod.authors = "okil6"
+mod.license = "WTFPL"
+
+deps.fabric_loader = "0.20.1"
+
+["1.21.1"]
+[fabric."1.21.1"]
+mod.mc_compat = "1.21.1"
+[neoforge."1.21.1"]
+mod.mc_compat = "[1.21.1]"
+deps.neo_loader = "21.1.268"
+
+["1.21.2"]
+[fabric."1.21.2"]
+mod.mc_compat = "1.21.2"
+[neoforge."1.21.2"]
+mod.mc_compat = "[1.21.2]"
+deps.neo_loader = "21.2.1-beta"
+
+["1.21.3"]
+[fabric."1.21.3"]
+mod.mc_compat = "1.21.3"
+[neoforge."1.21.3"]
+mod.mc_compat = "[1.21.3]"
+deps.neo_loader = "21.3.100"
+
+["1.21.4"]
+[fabric."1.21.4"]
+mod.mc_compat = "1.21.4"
+[neoforge."1.21.4"]
+mod.mc_compat = "[1.21.4]"
+deps.neo_loader = "21.4.161"
+
+["1.21.5"]
+[fabric."1.21.5"]
+mod.mc_compat = "1.21.5"
+[neoforge."1.21.5"]
+mod.mc_compat = "[1.21.5]"
+deps.neo_loader = "21.5.101"
+
+["1.21.6"]
+[fabric."1.21.6"]
+mod.mc_compat = "1.21.6"
+[neoforge."1.21.6"]
+mod.mc_compat = "[1.21.6]"
+deps.neo_loader = "21.6.20-beta"
+
+["1.21.7"]
+[fabric."1.21.7"]
+mod.mc_compat = "1.21.7"
+[neoforge."1.21.7"]
+mod.mc_compat = "[1.21.7]"
+deps.neo_loader = "21.7.25-beta"
+
+["1.21.8"]
+[fabric."1.21.8"]
+mod.mc_compat = "1.21.8"
+[neoforge."1.21.8"]
+mod.mc_compat = "[1.21.8]"
+deps.neo_loader = "21.8.57"
+
+["1.21.9"]
+[fabric."1.21.9"]
+mod.mc_compat = "1.21.9"
+[neoforge."1.21.9"]
+mod.mc_compat = "[1.21.9]"
+deps.neo_loader = "21.9.16-beta"
+
+["1.21.10"]
+[fabric."1.21.10"]
+mod.mc_compat = "1.21.10"
+[neoforge."1.21.10"]
+mod.mc_compat = "[1.21.10]"
+deps.neo_loader = "21.10.64"
